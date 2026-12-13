@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- الأيقونة بتاعت اللعبة اللي رفعناها -->
+    <link rel="icon" type="image/png" href="/dream-car-logo.png" />
+    
+    <!-- إعدادات الشاشة عشان تمنع الزووم وتخلي اللعبة تملى الشاشة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    
+    <title>DREAM CAR - 3D Simulator</title>
+    
+    <!-- ستايل أساسي عشان يخلي الخلفية سودة ويمنع أي سكرول في الشاشة -->
+    <style>
+      body, html {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: #000000;
+        overflow: hidden;
+        font-family: 'Arial', sans-serif;
+        /* منع تحديد النصوص عشان تبان كلعبة مش موقع */
+        user-select: none; 
+        -webkit-user-select: none;
+      }
+      
+      #root {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- المكان اللي اللعبة كلها هتشتغل جواه -->
+    <div id="root"></div>
+    
+    <!-- ربط ملف التشغيل الأساسي -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
